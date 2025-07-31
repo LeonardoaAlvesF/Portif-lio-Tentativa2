@@ -1,0 +1,17 @@
+rgba(56, 189, 248, 0.2) 
+
+#1e293b
+
+#3d5377
+
+#38bdf8
+
+#0ea5e9
+
+#472499
+
+Background
+#0f172a
+
+Fundo de imagem HardSkills
+#5A5A5A

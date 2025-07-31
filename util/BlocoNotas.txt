@@ -1,0 +1,101 @@
+// Descrição: Bloco de notas para anotações e lembretes
+
+Linguagens de programação / Home:
+• Front-End - HTML CSS JS
+• Back-End - C# Python(Basico) PHP(Basico)
+• Banco de Dados - SQL
+
+
+Habilidades Distintas / HardSkills:
+• Desenvolvimento Web
+• Redes de Computadores
+• Montagem e Manutenção de Computadores
+• Consultoria de TI
+• Suporte Técnico
+• Windows Server / Active Directory
+• Experiencia com Office 365 e Google WorkSpace
+
+Habilidades Comportamentais / SoftSkills:
+• Trabalho em equipe
+• Comunicação eficaz
+• Resolução de problemas
+• Adaptabilidade
+• Pensamento crítico
+• Proatividade
+• Gestão do tempo
+• Empatia
+
+Projetos:
+• Primeiro Projeto em Python - Banco de funcionarios com Banco de dados improvisado com TXTs
+• Site de Delivery Hamburgueria - HTML CSS JS
+• Site de Portifolio - HTML CSS JS
+• Não sei se entra ao caso (Site do elite photo que copiei)
+
+Contato:
+• E-mail
+• Currículo
+• LinkedIn
+• GitHub
+• Telefone
+• Instagram
+
+<----Textos do site------------------------------------------------------------------------->
+
+--Texto Parte 1 foto e texto 3 frases
+    "Olá, eu sou desenvolvedor web formado no Cotemig",
+    "Crio sites responsivos em linguagens atuais como React",
+    "Conhecimento em back-end como C# e Python, além de bancos de dados SQL."
+
+--Texto "Sobre mim"
+    "Meu nome é Leonardo, estou ligado a tecnologia desde pequeno por conta do meu irmão mais velho, que sempre me incentivou a aprender mais sobre computadores e programação. Sou muito curioso e sempre estou buscando aprender sobre novas tecnologias."
+
+--Texto "Estudos"
+    "Formado no Cotemig, com experiência em criar sites responsivos e aplicações. Tenho conhecimento em linguagens modernas como React, além de back-end como C# e Python, e bancos de dados SQL. Sempre buscando aprender e me aprimorar na área de desenvolvimento web e de software."
+
+--Texto "HardSkills"
+
+    --Texto "Suporte e Redes"
+    "Competencia em montagem e manutenção de computadores, consultoria de TI e suporte técnico. Habilidades adiquiridas em cursos online, no Cotemig e em estágio"
+
+    --Texto "Active Directory e Windows Server"
+    "Experiência em gerenciamento de usuários e permissões, além de configuração de políticas de segurança. Habilidades adquiridas em cursos online e em estágio."
+
+--Texto "SoftSkills" - Bem Resumido
+
+    ✅ Trabalho em equipe
+    Colaboro bem em projetos, trocando ideias para alcançar o melhor resultado.
+
+    ✅ Comunicação eficaz
+    Transmito informações técnicas de forma clara para colegas e clientes.
+
+    ✅ Resolução de problemas
+    Gosto de analisar desafios e encontrar soluções práticas e rápidas.
+
+    ✅ Adaptabilidade
+    Consigo me ajustar a novas tecnologias e mudanças de projeto sem dificuldades.
+
+    ✅ Pensamento crítico
+    Avalio cada situação de forma lógica para tomar decisões assertivas.
+
+    ✅ Proatividade
+    Antecipar problemas e buscar melhorias faz parte da minha rotina.
+
+--Texto "SoftSkills" - Menos Resumido
+
+    ✅ Trabalho em equipe
+    Participo ativamente de projetos colaborativos, ajudando colegas, compartilhando conhecimento e respeitando diferentes opiniões para alcançar objetivos em conjunto.
+
+    ✅ Comunicação eficaz
+    Tenho facilidade para explicar conceitos técnicos de forma simples, garantindo que a equipe e os clientes entendam as soluções e etapas do desenvolvimento.
+
+    ✅ Resolução de problemas
+    Sou motivado por desafios: identifico causas raiz, analiso diferentes cenários e implemento soluções práticas para resolver problemas de forma eficiente.
+
+    ✅ Adaptabilidade
+    Estou sempre pronto para aprender novas linguagens, frameworks ou metodologias, me adaptando rapidamente a mudanças de requisitos ou de equipe.
+
+    ✅ Pensamento crítico
+    Avalio informações e decisões com cuidado, questiono suposições e proponho melhorias para que o projeto siga o melhor caminho possível.
+
+    ✅ Proatividade
+    Tenho iniciativa para sugerir ideias, otimizar processos e antecipar dificuldades, contribuindo para manter o projeto no prazo e com qualidade.

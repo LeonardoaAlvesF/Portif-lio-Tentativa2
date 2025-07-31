@@ -1,0 +1,101 @@
+/* -------------------------------------- Global Styles -------------------------------------- */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+    text-decoration: none;
+    /* border: 1px solid purple; */
+}
+html {
+    scroll-behavior: smooth;
+}
+body{
+    background-color: #1b1f24;
+    font-family: Arial, sans-serif;
+}
+
+/* ----------------------------------------- Navbar ------------------------------------------ */
+nav {
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif; /*Spacegrotesk, sans-serif*/
+    font-size: 23px;
+    color: #ffffff;
+}
+#nav-list{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+#nav-list li a{
+    color: #ffffff;
+    transition: color 0.3s ease;
+
+    position: relative;
+    text-decoration: none;
+}
+#nav-list li a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 1px;
+    background-color: #ffffff;
+    transition: width 0.3s ease
+}
+#nav-list li a:hover::after {
+  width: 100%;
+}
+
+/* ----------------------------------------- Hero Section ------------------------------------------ */
+header{
+    display: grid;
+    grid-template-columns: 0.7fr 0.5fr;
+    height: 90vh;
+    align-items: center;
+    margin: 0px 150px;
+    grid-column-gap: 30%;
+}
+#left-hero h1{
+    font-size: 65px;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+#left-hero p{
+    font-size: 18px;
+    color: #ffffff;
+    margin-top: 10px;
+    line-height: 1.5;
+}
+#right-hero h1{
+    font-size: 30px;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+#right-hero p{
+    font-size: 13px;
+    color: #ffffff;
+    margin-top: 10px;
+    line-height: 1.5;
+}
+#top-line{
+    width: 75%;
+    height: 4px;
+    background-color: #ffffff;
+}
+#top-line-2{
+    width: 75%;
+    height: 2px;
+    margin: 18px 0px;
+    background-color: #fffefe3b;
+}
