@@ -39,3 +39,18 @@ Basta abrir o arquivo `index.html` em seu navegador. Para visualizar a versão a
 > - Pensar em animações para a entrada da seção About Me.
 >
 > *Lembrete: Ao retornar ao projeto, revisar onde parei e seguir as etapas acima para avançar no desenvolvimento.*
+
+**Segundo commit - 2025-08-08**
+
+> Atualizações significativas no portfólio:
+> - Finalizei o **header**, incluindo a seção "About Me" com textos detalhados sobre minha trajetória e formação.
+> - Implementei a seção **HardSkills** com um carrossel funcional, contendo cards para cada habilidade técnica (HTML, CSS, JS, React, C#, SQL).  
+> - Adicionei botões de navegação no carrossel, que desativam automaticamente ao atingir o início ou o final.  
+> - Ajustei o comportamento do carrossel para atualizar os botões mesmo durante o movimento automático.
+>
+> **Próxima etapa:**  
+> - Criar a seção **SoftSkills**, destacando habilidades comportamentais.  
+> - Iniciar a seção **Projetos**, adicionando links para repositórios e demonstrações.  
+> - Revisar o design geral para garantir consistência visual e responsividade.
+>
+> *Lembrete: Testar o portfólio em diferentes navegadores e dispositivos para garantir compatibilidade.*
