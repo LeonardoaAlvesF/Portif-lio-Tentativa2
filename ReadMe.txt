@@ -54,3 +54,19 @@ Basta abrir o arquivo `index.html` em seu navegador. Para visualizar a versão a
 > - Revisar o design geral para garantir consistência visual e responsividade.
 >
 > *Lembrete: Testar o portfólio em diferentes navegadores e dispositivos para garantir compatibilidade.*
+
+**Terceiro commit - 2025-09-11**
+
+> Adicionei a seção **Projetos** ao portfólio, destacando meus trabalhos mais recentes:
+> - Criei uma estrutura com duas colunas para exibir os cards de projetos.
+> - Cada card contém informações sobre o projeto, incluindo título, descrição e botões para acessar o projeto e o repositório no GitHub.
+> - Adicionei um efeito de hover nos cards, onde o card ativo ganha destaque e os outros têm o brilho reduzido.
+> - Ajustei o design para garantir consistência visual com o restante do portfólio.
+> - Apliquei responsividade para que a seção de projetos seja exibida corretamente em diferentes tamanhos de tela.
+
+> **Próxima etapa:**  
+> - Finalizar a seção **SoftSkills**, destacando habilidades comportamentais.  
+> - Revisar a responsividade geral do site, garantindo uma boa experiência em dispositivos móveis.  
+> - Adicionar mais projetos à seção **Projetos**, com links para demonstrações e repositórios.
+
+> *Lembrete: Escolher os projetos para clocar nos cards*

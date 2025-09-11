@@ -29,7 +29,7 @@ Projetos:
 • Primeiro Projeto em Python - Banco de funcionarios com Banco de dados improvisado com TXTs
 • Site de Delivery Hamburgueria - HTML CSS JS
 • Site de Portifolio - HTML CSS JS
-• Não sei se entra ao caso (Site do elite photo que copiei)
+• Site do elite photo que copiei
 
 Contato:
 • E-mail
