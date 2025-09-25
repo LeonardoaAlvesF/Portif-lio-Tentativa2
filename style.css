@@ -47,7 +47,36 @@ body {
     font-size: 40px;
     color: #ffffff;
 }
+.indice p{ /* Deve ser usado em P */
+    font-size: 15px;
+    color: #c3cad5;
+    margin-top: 10px;
+    line-height: 1.5;
+}
+.indice h2{ /* Deve ser usado em H2 */  
+    font-size: 25px;
+    color: #ffffff;
+}
 
+.top-line-1 {
+    width: 80%;
+    height: 3px;
+    background-color: #ffffff;
+}
+
+.top-line-2 {
+    width: 75%;
+    height: 2px;
+    margin: 16px 0px;
+    background-color: #fffefe3b;
+}
+
+.top-line-3 {
+    width: 75%;
+    height: 1px;
+    margin: 16px 0px;
+    background-color: #ffffff;
+}
 /* ----------------------------------------- Navbar ------------------------------------------ */
 nav {
     top: 0;
@@ -128,19 +157,6 @@ header {
     color: #c3cad5;
     margin-top: 10px;
     line-height: 1.5;
-}
-
-#top-line {
-    width: 75%;
-    height: 4px;
-    background-color: #ffffff;
-}
-
-#top-line-2 {
-    width: 75%;
-    height: 2px;
-    margin: 16px 0px;
-    background-color: #fffefe3b;
 }
 
 /* ----------------------------------------- About Me Section -------------------------------------- */
@@ -289,14 +305,14 @@ header {
     grid-template-rows: auto;
     grid-template-columns: 1fr 1fr;
     grid-column-gap: 10px;
-    height: 200vh;
+    height: 230vh;
     width: 100%;
     align-items: flex-start;
     background-color: #2d343f66;
     padding: 10% 16%;
 }
 #titleProjects{
-    height: 200px;
+    height: 250px;
 }
 #titleProjects a{
     color: #ffffff;
@@ -383,22 +399,40 @@ header {
     line-height: 1.5;
 }
 
-
-
-
-
-
-
-
-
-
+#projects:has(.cardProject:hover) .cardProject:not(:hover) {
+    filter: brightness(0.5);
+    transition: 0.4s ease;
+    scale: 0.98;
+}
 
 .cardProject:hover {
     transform: translateY(-5px) translateX(5px);
     transition: 0.4s;
+    scale: 1.05;
     box-shadow: -5px 3px 7px rgba(0, 0, 0, 0.5);
+    filter: brightness(1.2);
 }
-.cardProject:hover ~ .cardProject {
-    filter: brightness(0.5);
-    transition: 0.4s ease;
+/* ---------------------------------------------- SoftSkills -------------------------------------------- */
+#softSkills{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-color: #1b1f24;
+}
+#softSkills-container{
+    display: flex;
+    width: 80%;
+    height: 70vh;
+    gap: 15%;
+    justify-content: center;
+}
+#softSkills-left{
+    
+}
+#softSkills-right{
+    display: flex;
+    flex-direction: column;
+    gap: 5%;
 }

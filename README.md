@@ -70,3 +70,17 @@ Basta abrir o arquivo `index.html` em seu navegador. Para visualizar a versão a
 > - Adicionar mais projetos à seção **Projetos**, com links para demonstrações e repositórios.
 
 > *Lembrete: Escolher os projetos para clocar nos cards*
+
+**Quarto commit - 2025-09-25**
+
+> Atualizações significativas no portfólio:
+> - Finalizei a seção **SoftSkills**, destacando habilidades interpessoais como trabalho em equipe, comunicação eficaz, resolução de problemas, entre outras.
+> - Melhorei o efeito de hover na seção **HardSkills**, adicionando transições mais suaves e um destaque visual aprimorado para os cards.
+> - Ajustei o comportamento do hover na seção **Projetos**, garantindo que o brilho dos cards seja reduzido apenas quando outro card estiver ativo.
+
+> **Próxima etapa:**
+> - Criar a seção **Contato**, incluindo informações como e-mail, LinkedIn, GitHub e outras formas de contato.
+> - Revisar o design geral para garantir consistência visual e responsividade em todas as seções.
+> - Adicionar mais projetos à seção **Projetos**, com links para demonstrações e repositórios.
+
+> *Lembrete: Escolher os projetos para colocar nos cards.*
