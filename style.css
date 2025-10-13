@@ -345,7 +345,7 @@ header {
     transition: 1s;
 }
 .cardProject button{
-    background: linear-gradient(to left, #5d6c83 50%, #3e4859 50%);
+    background: linear-gradient(to left, #1b1f24 50%, #075fe3 50%);
     background-size: 200% 100%;
     background-position: right bottom;
     border: none;
@@ -436,3 +436,127 @@ header {
     flex-direction: column;
     gap: 5%;
 }
+
+/* ----------------------------------------------- Contact ------------------------------------------------ */
+
+#contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 100px 150px;
+    background-color: #2d343f66;
+    min-height: 80vh;
+}
+
+#contact-top {
+    width: 100%;
+    max-width: 1000px;
+    margin-bottom: 50px;
+}
+
+#contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    width: 100%;
+    max-width: 1000px;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    padding: 25px;
+    background-color: #21252b;
+    border: 1px solid #323842;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #ffffff;
+    transition: all 0.3s ease-out; 
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-card {
+    transition: all 0.3s ease-out;
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-card.active:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 20px rgba(7, 95, 227, 0.2); 
+    border-color: #075fe3;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 20px rgba(7, 95, 227, 0.2); 
+    border-color: #075fe3;
+}
+
+.contact-card svg {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    margin-right: 20px;
+}
+
+.card-info h2 {
+    font-size: 20px;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.card-info p {
+    font-size: 14px;
+    color: #c3cad5;
+}
+
+.action-text, .copy-text {
+    margin-left: auto;
+    font-size: 14px;
+    font-family: 'JetBrains Mono Bold', monospace;
+    color: #075fe3;
+    padding: 5px 10px;
+    border: 1px solid #075fe3;
+    border-radius: 4px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    background: linear-gradient(to left, #2d343f66 50%, #075fe3 50%);
+    background-size: 205% 100%;
+    background-position: right bottom;  
+}
+
+.action-text:hover{
+    color: #ffffff;
+    background-position: left bottom;
+    transition: background-color 0.5s ease;
+    transition: 1s;
+}
+
+.contact-card:hover .contact-card:hover .copy-text {
+    background-color: #075fe3;
+    color: #ffffff;
+}
+
+.slide-in-bottom { 
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.slide-in-bottom.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.contact-item-reveal {
+    opacity: 0;
+    transform: translateY(30px); 
+    transition: opacity 0.3s ease-out, transform 0.3s ease-out;
+}
+
+.contact-item-reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+

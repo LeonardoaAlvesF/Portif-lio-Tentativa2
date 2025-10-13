@@ -84,3 +84,20 @@ Basta abrir o arquivo `index.html` em seu navegador. Para visualizar a versão a
 > - Adicionar mais projetos à seção **Projetos**, com links para demonstrações e repositórios.
 
 > *Lembrete: Escolher os projetos para colocar nos cards.*
+
+**Quinto commit - 2025-10-12**
+
+> Atualizações importantes no portfólio:
+> - Finalizei a seção **Contato**, adicionando links para e-mail, currículo, LinkedIn, GitHub, telefone e Instagram.
+> - Substituí algumas **SVGs** para melhorar a consistência visual e a identidade do portfólio.
+> - Ajustei o efeito de hover na seção **HardSkills**, tornando as transições mais suaves e destacando melhor os cards.
+
+> **Próxima etapa:**
+> - Atualizar as informações da seção **Projetos**, garantindo que cada card tenha um projeto único e relevante.
+> - Revisar e ajustar os links e informações da seção **Contato**.
+> - Trabalhar na responsividade geral do site, garantindo uma boa experiência em diferentes dispositivos e resoluções.
+> - Revisar os tamanhos e proporções do site para melhorar a experiência na resolução nativa.
+> - Revisar a estrutura dos codigos (HTML, CSS, JS)
+> - Revisar a presença de linhas desnecessarias no Css
+
+> *Lembrete: Escolher os projetos para colocar nos cards da seção **Projetos**.*

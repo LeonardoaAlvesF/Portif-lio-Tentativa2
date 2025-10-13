@@ -65,3 +65,46 @@ function handleScroll() {
 
 // Escuta o evento de scroll
 window.addEventListener('scroll', handleScroll);
+
+
+
+
+
+/* ----------------------------------------- Transition Contact Section ------------------------------------------ */
+
+// Seleciona o elemento de texto (título, parágrafo)
+const contactText = document.querySelector('#contact-text'); 
+// Seleciona o contêiner dos cartões (será usado para checar a visibilidade)
+const contactGrid = document.querySelector('#contact-grid'); 
+// Seleciona *TODOS* os cartões com a nova classe 'contact-item-reveal'
+const contactCards = document.querySelectorAll('.contact-item-reveal'); 
+
+// NOTA: A função isElementInViewport(el) já existe no seu script.js. 
+// A função abaixo a utiliza para checar se a área de Contato entrou na tela.
+
+function handleContactScroll() {
+    // Usamos o container do grid para saber quando a seção está visível
+    if (isElementInViewport(contactGrid)) {
+        
+        // 1. Revela o texto imediatamente
+        contactText.classList.add('active'); 
+
+        // 2. Revela os cartões sequencialmente (staggered)
+        contactCards.forEach((card, index) => {
+            // Adiciona um delay de 100ms para cada cartão (ex: 0ms, 100ms, 200ms...)
+            // O +300ms garante que os cartões comecem a aparecer após o texto já ter surgido.
+            setTimeout(() => {
+                card.classList.add('active');
+            }, 100 * index + 300); 
+        });
+
+        // Remove o listener para que a animação só ocorra uma vez e pare de consumir recursos
+        window.removeEventListener('scroll', handleContactScroll);
+    }
+}
+
+// Escuta o evento de scroll
+window.addEventListener('scroll', handleContactScroll); 
+
+// Adiciona a classe 'active' se a seção já estiver visível no carregamento da página
+handleContactScroll();
