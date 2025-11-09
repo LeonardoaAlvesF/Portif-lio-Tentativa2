@@ -33,7 +33,7 @@ body {
 }
 
 .indice span { /* Deve ser usado em span */ 
-    font-size: 18px;
+    font-size: 16px;
     color: #c3cad5;
     margin-top: 10px;
     line-height: 1.5;
@@ -44,17 +44,17 @@ body {
     height: 18px;
 }
 .indice h1{ /* Deve ser usado em H1 */  
-    font-size: 40px;
+    font-size: 30px;
     color: #ffffff;
 }
 .indice p{ /* Deve ser usado em P */
-    font-size: 15px;
+    font-size: 13px;
     color: #c3cad5;
     margin-top: 10px;
     line-height: 1.5;
 }
 .indice h2{ /* Deve ser usado em H2 */  
-    font-size: 25px;
+    font-size: 20px;
     color: #ffffff;
 }
 
@@ -88,7 +88,7 @@ nav {
     justify-content: space-between;
     padding: 0 140px;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-    font-size: 20px;
+    font-size: 15px;
     color: #ffffff;
 }
 
@@ -131,29 +131,29 @@ header {
     background-image: url(/Images/Camisa\ Branca\ sem\ fundo\ 892x1280.png  );
     background-repeat: no-repeat;
     background-size: 50%;
-    background-position: 50% -300%;
+    background-position: 50% -30%;
 
 }
 
 #left-hero h1 {
-    font-size: 65px;
+    font-size: 50px;
     color: #ffffff;
 }
 
 #left-hero p {
-    font-size: 18px;
+    font-size: 14px;
     color: #c3cad5;
     margin-top: 10px;
     line-height: 1.5;
 }
 
 #right-hero h1 {
-    font-size: 30px;
+    font-size: 20px;
     color: #ffffff;
 }
 
 #right-hero p {
-    font-size: 13px;
+    font-size: 14px;
     color: #c3cad5;
     margin-top: 10px;
     line-height: 1.5;
@@ -304,12 +304,12 @@ header {
     display: grid;
     grid-template-rows: auto;
     grid-template-columns: 1fr 1fr;
-    grid-column-gap: 10px;
-    height: 230vh;
+    grid-column-gap: 40px;
+    height: 260vh;
     width: 100%;
     align-items: flex-start;
     background-color: #2d343f66;
-    padding: 10% 16%;
+    padding: 10% 22%;
 }
 #titleProjects{
     height: 250px;
@@ -338,10 +338,10 @@ header {
     display: flex;
     flex-direction: column;
     background-color: #2d343f66;
-    height: 550px;
-    width: 500px;
+    height: 500px;
+    width: 400px;
     border-radius: 35px;
-    margin-bottom: 8%;
+    margin-bottom: 16%;
     transition: 1s;
 }
 .cardProject button{
@@ -352,7 +352,7 @@ header {
     border-radius: 15px;
     width: 115px;
     height: 40px;
-    font-size: 14px;
+    font-size: 11px;
     cursor: pointer;
     margin-top: 10px;
     transition: 1s;
@@ -384,16 +384,17 @@ header {
     padding: 0 5%;
 }
 .cardTitle svg{
-    width: 35px;
-    height: 35px;
+    width: 30px;
+    height: 30px;
     margin-bottom: -9px;
     margin-right: -4px;
 }
 .cardTitle h2{
+    font-size: 26px;
     color: #ffffff;
 }
 .cardTitle p{
-    font-size: 16px;
+    font-size: 12px;
     color: #c3cad5;
     margin-top: 10px;
     line-height: 1.5;
